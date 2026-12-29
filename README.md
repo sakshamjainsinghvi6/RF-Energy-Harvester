@@ -1,4 +1,5 @@
 # RF-Energy-Harvester 
 (Software used : ADS by Keysight)
+
 This project presents the design and characterization of a dual-band RF rectifier for RF  energy harvesting, operating at 2.4 GHz and 5.8 GHz with a 50 Ω system impedance.The proposed rectifier uses a Schottky diode-based voltage doubler with a microstrip matching network implemented on FR-4 PCB. 
 The system is designed for an input power range of +5 dBm to +10 dBm and targets efficient RF-to-DC conversion with a DC output above 1.1 V for all input power. The rectifier achieved conversion efficiencies of up to 33.1% at 2.4 GHz and 35.8% at 5.8 GHz at +5 dBm. The simulated S11 response also showed good dual-band matching with less than -20 dB at both 2.4 GHz and 5.8 GHz. The input impedance matching network was designed using microstrip stubs, open-ended stubs, and T-stubs, optimized to obtain effective impedance matching at both 2.4 GHz and 5.8 GHz. The simulated results demonstrate effective RF-to-DC conversion at both operating frequencies, with output voltages reaching 1.715 V at 2.4 GHz and 1.438 V at 5.8 GHz at +10 dBm.
